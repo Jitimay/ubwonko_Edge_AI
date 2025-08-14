@@ -1,0 +1,50 @@
+# Compiled files
+*.o
+*.exe
+*.out
+*.app
+
+# Arduino IDE files
+*.ino.hex
+*.ino.elf
+*.ino.map
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Model files (large)
+*.h5
+*.pb
+*.tflite
+
+# Test outputs
+test_results/
+benchmark_results/
