@@ -1,0 +1,60 @@
+{
+  "layers": [
+    {
+      "type": "dense",
+      "input_dim": 2,
+      "output_dim": 4,
+      "activation": "relu",
+      "weights": [
+        [
+          0.5,
+          -0.3,
+          0.2,
+          0.1
+        ],
+        [
+          -0.2,
+          0.4,
+          -0.1,
+          0.3
+        ]
+      ],
+      "bias": [
+        0.1,
+        -0.1,
+        0.05,
+        -0.05
+      ]
+    },
+    {
+      "type": "dense",
+      "input_dim": 4,
+      "output_dim": 1,
+      "activation": "sigmoid",
+      "weights": [
+        [
+          0.6
+        ],
+        [
+          -0.4
+        ],
+        [
+          0.3
+        ],
+        [
+          -0.2
+        ]
+      ],
+      "bias": [
+        0.0
+      ]
+    }
+  ],
+  "learning_rule": "stdp",
+  "learning_rate": 0.02,
+  "stdp_tau_plus": 15.0,
+  "stdp_tau_minus": 25.0,
+  "stdp_a_plus": 0.01,
+  "stdp_a_minus": 0.012,
+  "description": "Simple test model for STDP learning validation"
+}
